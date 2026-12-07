@@ -1,0 +1,22 @@
+# Copyright (c) 2024 Cole Smith
+# SPDX-License-Identifier: MIT
+
+if BOARD_BS_LP_60
+
+config ZMK_KEYBOARD_NAME
+    default "Rechteck"
+
+if USB
+
+config USB_NRFX
+    default y
+
+config USB_DEVICE_STACK
+    default y
+
+endif # USB
+
+config BT_CTLR
+    default BT
+
+endif # BOARD_BS_LP_60

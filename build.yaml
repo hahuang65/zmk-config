@@ -28,5 +28,7 @@ include:
   - board: nice_nano//zmk
     shield: waterfowl_right
   - board: bt60_hs//zmk
+  - board: bs_lp_60//zmk
+    artifact-name: rechteck
   - board: corneish_zen_left//zmk
   - board: corneish_zen_right//zmk

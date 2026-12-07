@@ -3,3 +3,4 @@
 .west-cache/
 .act-artifacts/
 firmware/
+__pycache__/
