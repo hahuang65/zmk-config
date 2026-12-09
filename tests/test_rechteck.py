@@ -39,6 +39,11 @@ class RechteckKeymapTest(unittest.TestCase):
         )
         self.assertEqual([len(row) for row in rechteck], [14, 14, 13, 12, 8])
 
+    def test_bluetooth_transmit_power_is_plus_8_dbm(self):
+        config = ROOT / "config/bs_lp_60.conf"
+        self.assertTrue(config.is_file(), f"Missing Rechteck configuration: {config.name}")
+        self.assertIn("CONFIG_BT_CTLR_TX_PWR_PLUS_8=y", config.read_text().splitlines())
+
     def test_build_target_has_one_matrix_position_per_key(self):
         matrix = (ROOT / "build.yaml").read_text()
         self.assertRegex(matrix, r"- board: bs_lp_60//zmk\s+artifact-name: rechteck")

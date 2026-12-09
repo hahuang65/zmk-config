@@ -27,6 +27,7 @@ Raise: [ BT4   ][ Clear BT ][ ·    ][ ·     ][ PrtSc ][ ·    ][ ·     ][ · 
 ```
 
 Hold Fn to use Raise.
+While holding Fn, press Z to mute, X to lower volume, C to raise volume, or V to play or pause.
 A dot keeps the base-layer action.
 The BT60's extra transparent binding after Backspace is omitted because the Rechteck has only 61 positions.
 
